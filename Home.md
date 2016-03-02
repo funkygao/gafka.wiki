@@ -8,7 +8,7 @@ I assume you have basic experience in golang before playing with gafka.
 
     go get github.com/funkygao/gafka
     cd $GOPATH/src/github.com/funkygao/gafka
-    go get ./...  # install all dependent packages
+    go get ./...    # install all dependent packages
     ./build -it gk  # build and install command 'gk'
     $GOPATH/bin/gk  # try 'gk' command, and see what happends
     ./build -it zk  # build and install command 'zk'
