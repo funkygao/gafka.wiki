@@ -14,6 +14,9 @@ I assume you have basic experience in golang before playing with gafka.
     ./build -it zk  # build and install command 'zk'
     $GOPATH/bin/zk  # try 'zk' command, and see what happends
 
+    # to change zones according to your environment, modify $HOME/.gafka
+    # $HOME/.gafka.cf is installed the first time you run command 'gk'
+
 ### kateway
 
 A fully-managed real-time secure and reliable RESTful Cloud Pub/Sub streaming message service.
@@ -24,4 +27,7 @@ WIKI to be done.
 
 Elastic haproxy that sits in front of kateway.
 It uses zookeeper to dynamically locate and distribute load to kateway instances.
+
+With ehaproxy, you needn't modify haproxy configurations before scaling up/down kateway(backend)
+instances. All is automatically done inside ehaproxy.
     
