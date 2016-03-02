@@ -12,4 +12,4 @@ This document outlines some of the conventions on development workflow, commit m
 
 The coding style suggested by the Golang community is used in gakfa.
 
-Please follow this style to make TiDB easy to review, maintain and develop.
+Please follow this style to make gafka easy to review, maintain and develop.
