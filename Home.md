@@ -1,1 +1,27 @@
 Welcome to the gafka wiki!
+
+### Assumption
+
+I assume you have basic experience in golang before playing with gafka.
+
+### Quick Start
+
+    go get github.com/funkygao/gafka
+    cd $GOPATH/src/github.com/funkygao/gafka
+    go get ./...  # install all dependent packages
+    ./build -it gk  # build and install command 'gk'
+    $GOPATH/bin/gk  # try 'gk' command, and see what happends
+    ./build -it zk  # build and install command 'zk'
+    $GOPATH/bin/zk  # try 'zk' command, and see what happends
+
+### kateway
+
+A fully-managed real-time secure and reliable RESTful Cloud Pub/Sub streaming message service.
+
+WIKI to be done.
+
+### ehaproxy
+
+Elastic haproxy that sits in front of kateway.
+It uses zookeeper to dynamically locate and distribute load to kateway instances.
+    
