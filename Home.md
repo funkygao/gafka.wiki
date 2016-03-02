@@ -21,7 +21,10 @@ I assume you have basic experience in golang before playing with gafka.
 
 A fully-managed real-time secure and reliable RESTful Cloud Pub/Sub streaming message service.
 
-WIKI to be done.
+That is another project 'manager' that is a web base UI to manage the Pub/Sub system, which is
+not open sourced yet. Reason, it is too closely connected with my corp business rules.
+
+Enter directory cmd/kateway to find more detailed information. More wiki will be added.
 
 ### ehaproxy
 
